@@ -6,34 +6,32 @@ Below is a list of roles and the feature set that are most likely to be used by 
 The feature list and the requirements on each feature is discussed under the "Feature List" tab.
  
 ## Features for DVT Engineers
+- Command Line Interface (CLI)
+- System Test
+- Stress Tests
 
-Command Line Interface (CLI)
-Fault Isolation
-Features for Manufacturing
-Functional Test
-Test Lists
-Fault Isolation
-Logging Levels
-Burn-In Test / Ongoing Reliability Test
-Duration based Test Lists
-Stress Tests
-System Test
-Online Diagnostics
+## Features for Manufacturing
+- Functional Test
+- Test Lists
+- Burn-In Test / Ongoing Reliability Test
+- Duration based Test Lists
+
+## Features for Production Code
+- Online Diagnostics
 
 ## Features for Field Issue Reporting
-
-Graceful Abort
-Logging Mechanism
-Initialization levels?
-Features for Developers
+- Logging Levels
+- Fault Isolation
+- Graceful Abort
+- Logging Mechanism
+- Initialization levels
 
 ## Robustness 
-Coverage
-Debug Capability
+- Coverage
+- Debug Capability
 
 ## Maintenance
-
-Isolation from User Proprietary Code
-Software Libraries and RPMS
-Diagnostics software regression
-Continuous Integration
+-Isolation from User Proprietary Code
+-Software Libraries and RPMS
+-Diagnostics software regression
+-Continuous Integration
