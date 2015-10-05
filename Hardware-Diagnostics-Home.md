@@ -31,7 +31,7 @@ The feature list and the requirements on each feature is discussed under the "Fe
 - Debug Capability
 
 ## Maintenance
--Isolation from User Proprietary Code
--Software Libraries and RPMS
--Diagnostics software regression
--Continuous Integration
+- Isolation from User Proprietary Code
+- Software Libraries and RPMS
+- Diagnostics software regression
+- Continuous Integration
